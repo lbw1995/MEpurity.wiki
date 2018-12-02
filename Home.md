@@ -1,4 +1,12 @@
 Welcome to the MEpurity wiki!
 
 # What is MEpurity?
-MEpurity is a C++ program for calculating Tumor Purity using DNA methylation data without matched normal control sample.
+Next-generation sequencing has revolutionized the study of cancer genomes. However, the tumor sample we obtained always consist of a mixture of normal and tumor tissue and the reads we get can be of multiple clonal types. MEpurity is a C++ program for calculating Tumor Purity using DNA methylation data without matched normal control sample. 
+
+For more details about MEpurity, please visit the page [Introduction of MEpurity](https://github.com/lbw1995/MEpurity).
+
+# Requirement
+To compile MEpurity you need two things: G++ (which usually are already installed on Linux) and Boost C++ Libraries. The last is not installed on Linux by default, but it can be downloaded from:
+[Boostlib](https://www.boost.org/users/history/version_1_69_0.html)
+
+
