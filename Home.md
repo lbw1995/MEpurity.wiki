@@ -10,6 +10,7 @@ For more details about MEpurity, please visit the page [Introduction of MEpurity
 To compile MEpurity you need two things: G++ (which usually are already installed on Linux) and Boost C++ Libraries. The last is not installed on Linux by default, but it can be downloaded from:
 [Boostlib](https://www.boost.org/users/history/version_1_69_0.html)
 ## Install from source
-Download the compressed source file MEpurity.zip and so as follows:
+Download the compressed source file MEpurity.zip and do as follows:
+
 `$ tar`
 
