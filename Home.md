@@ -14,5 +14,5 @@ Download the compressed source file MEpurity.tar.gz and do as follows:
 
     $ tar -xzvf MEpurity.tar.gz
     $ cd ./MEpurity/src
-    $ g++ 
+    $ g++ bmm.cpp file.cpp help.cpp kmeans.cpp -o MEpurity -I [path-to-boostlib]/include/
 
