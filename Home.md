@@ -23,3 +23,9 @@ Download the compressed source file MEpurity.tar.gz and do as follows:
     -F:     The config file path of input data. Either this, a 450k methylation input data.
     -m:     The normal mapfile under path of this software.
     -o:     The output file path that you would like to contain the results.
+## Optional parameters:
+    -h      Show this help message and exit.
+    -s      The number of CpG sites that you want to use in the map file. <int> (Default:80000)
+    -t      The maximum iteration time of bmm algorithm. <int> (Default:10000)
+    -c      The least percemtage of sites belonging to a cluster that would not be filted. <float> (Default:0.01)
+    -n      The original number of clusters. <int> (Default:10)
