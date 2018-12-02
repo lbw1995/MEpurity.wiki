@@ -23,6 +23,7 @@ Download the compressed source file MEpurity.tar.gz and do as follows:
     -F:     The config file path of input data. Either this, a 450k methylation input data.
     -m:     The normal mapfile under path of this software.
     -o:     The output file path that you would like to contain the results.
+The config file is a file which contains only one column and each line is the file path of one 450k methylation input data.
 ## Optional parameters:
     -h      Show this help message and exit.
     -s      The number of CpG sites that you want to use in the map file. <int> (Default:80000)
