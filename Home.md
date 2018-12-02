@@ -15,4 +15,11 @@ Download the compressed source file MEpurity.tar.gz and do as follows:
     $ tar -xzvf MEpurity.tar.gz
     $ cd ./MEpurity/src
     $ g++ bmm.cpp file.cpp help.cpp kmeans.cpp -o MEpurity -I [path-to-boostlib]/include/
-
+# Usage
+    Version 0.1
+    ./MEpurity [options]
+## Required parameters:
+    -f:     The 450k methylation input data. Either this, a config file of input data.
+    -F:     The config file path of input data. Either this, a 450k methylation input data.
+    -m:     The normal mapfile under path of this software.
+    -o:     The output file path that you would like to contain the results.
