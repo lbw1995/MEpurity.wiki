@@ -12,7 +12,7 @@ To compile MEpurity you need two things: G++ (which usually are already installe
 ## Install from source
 Download the compressed source file MEpurity.tar.gz and do as follows:
 
-`$ tar -xzvf MEpurity.tar.gz`
-`$ cd ./MEpurity/src`
-`$ g++ `
+    $ tar -xzvf MEpurity.tar.gz
+    $ cd ./MEpurity/src
+    $ g++ 
 
