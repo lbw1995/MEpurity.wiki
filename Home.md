@@ -1,7 +1,7 @@
 Welcome to the MEpurity wiki!
 
 # What is MEpurity?
-Next-generation sequencing has revolutionized the study of cancer genomes. However, the tumor sample we obtained always consist of a mixture of normal and tumor tissue and the reads we get can be of multiple clonal types. MEpurity is a C++ program for calculating Tumor Purity using DNA methylation data without matched normal control sample. 
+Next-generation sequencing has revolutionized the study of cancer genomes. However, the tumor sample we obtained always consist of a mixture of normal and tumor tissue and the reads we get can be of multiple clonal types. MEpurity is a C++ program for calculating Tumor Purity using DNA methylation 450k data without matched normal control sample. 
 
 For more details about MEpurity, please visit the page [Introduction of MEpurity](https://github.com/lbw1995/MEpurity).
 
@@ -29,3 +29,9 @@ Download the compressed source file MEpurity.tar.gz and do as follows:
     -t      The maximum iteration time of bmm algorithm. <int> (Default:10000)
     -c      The least percemtage of sites belonging to a cluster that would not be filted. <float> (Default:0.01)
     -n      The original number of clusters. <int> (Default:10)
+## Example
+    ./MEpurity -f ../test/test.txt -m ../map.txt -o ./output.txt
+# Output
+The output file contains 2 columns:
+1.Sample id
+2.Tumor purity value
