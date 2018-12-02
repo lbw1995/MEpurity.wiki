@@ -11,5 +11,5 @@ To compile MEpurity you need two things: G++ (which usually are already installe
 [Boostlib](https://www.boost.org/users/history/version_1_69_0.html)
 ## Install from source
 Download the compressed source file MEpurity.zip and so as follows:
-    $ tar 
+`$ tar`
 
