@@ -30,6 +30,7 @@ Download the compressed source file MEpurity.tar.gz and do as follows:
     -c      The least percemtage of sites belonging to a cluster that would not be filted. <float> (Default:0.01)
     -n      The original number of clusters. <int> (Default:10)
 ## Example
+    tar -xzvf ../test/test.tar.gz
     ./MEpurity -f ../test/test.txt -m ../map.txt -o ./output.txt
 # Output
 The output file contains 2 columns:
