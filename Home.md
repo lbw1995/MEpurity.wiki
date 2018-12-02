@@ -5,8 +5,10 @@ Next-generation sequencing has revolutionized the study of cancer genomes. Howev
 
 For more details about MEpurity, please visit the page [Introduction of MEpurity](https://github.com/lbw1995/MEpurity).
 
-# Requirement
+# Install
+## Requirement
 To compile MEpurity you need two things: G++ (which usually are already installed on Linux) and Boost C++ Libraries. The last is not installed on Linux by default, but it can be downloaded from:
 [Boostlib](https://www.boost.org/users/history/version_1_69_0.html)
+## Install from source
 
 
