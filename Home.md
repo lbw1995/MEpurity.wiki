@@ -30,6 +30,7 @@ The config file is a file which contains only one column and each line is the fi
     -t      The maximum iteration time of bmm algorithm. <int> (Default:10000)
     -c      The least percemtage of sites belonging to a cluster that would not be filted. <float> (Default:0.01)
     -n      The original number of clusters. <int> (Default:10)
+    -v	    Output progress in terms of mixing coefficient (expected) values if 1. <bool> (Default:False)
 ## Example
     tar -xzvf ../test/test.tar.gz
     ./MEpurity -f ../test/test.txt -m ../map.txt -o ./output.txt
